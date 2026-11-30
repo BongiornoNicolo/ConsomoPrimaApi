@@ -1,4 +1,8 @@
 package org.example;
 
-public record Type() {
+public record Type(String name) {
+    @Override
+    public String toString(){
+        return name;
+    }
 }
